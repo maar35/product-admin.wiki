@@ -10,5 +10,4 @@ Implement each API endpoint with DELETE, GET, PATCH and POST HTTP methods. Reque
 
 - Programming language: Python
 - Programming framework: Django (​django-rest-framework​ - https://www.django-rest-framework.org/)
-
 - API resource formatting: jsonapi.org - http://jsonapi.org
